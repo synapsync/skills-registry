@@ -1,0 +1,37 @@
+{
+  "$schema": "https://synapsync.dev/schemas/cognitive-manifest.json",
+  "name": "health-vietnam-lab-interpreter",
+  "type": "skill",
+  "version": "1.0.0",
+  "description": "Interpret lab results and WHO-APAC nutrition metrics via zero-auth Health Vietnam MCP",
+  "author": {
+    "name": "Health Vietnam",
+    "url": "https://github.com/healthvietnam/healthvietnam.com"
+  },
+  "license": "CC-BY-4.0",
+  "category": "analytics",
+  "tags": [
+    "healthcare",
+    "clinical-labs",
+    "nutrition",
+    "mcp",
+    "who-apac",
+    "multilingual"
+  ],
+  "providers": [
+    "claude",
+    "openai",
+    "cursor",
+    "windsurf",
+    "copilot",
+    "gemini",
+    "codex"
+  ],
+  "file": "SKILL.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/healthvietnam/healthvietnam.com"
+  },
+  "createdAt": "2026-12-16T00:00:00Z",
+  "updatedAt": "2026-12-16T00:00:00Z"
+}
